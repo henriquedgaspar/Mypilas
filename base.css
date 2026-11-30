@@ -1,0 +1,40 @@
+:root {
+  /* CORES PRINCIPAIS */
+  --cor-verde: #127D00;
+  --cor-verde-hover: #0E6400;
+  --cor-azul: #004B86;
+  --cor-azul-hover: #003B6A;
+  --cor-vermelho: #C20303;
+
+  /* CORES NEUTRAS */
+  --cor-branco: #FFFFFF;
+  --cor-preto: #313131;
+  --cor-cinza: #95A4A5;
+  --cor-cinza-claro: #CCCCCC;
+  --cor-cinza-botao: #BBBBBB;
+  --cor-cinza-hover: #AAAAAA;
+
+  /* CORES DO MENU */
+  --cor-fundo-menu: #FBFBFB;
+  --cor-borda-menu: #EEEEEE;
+
+  /* CORES COMPLEMENTARES JÁ UTILIZADAS NO PROJETO */
+  --cor-fundo-chamada: #7AB55C;
+  --cor-fundo-depoimento: #E7E7E7;
+  --cor-fundo-rodape: #484848;
+}
+
+html {
+  font-size: 62.5%; /* 10px */
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.4rem;
+  color: var(--cor-preto);
+}
+
+* {
+  box-sizing: border-box;
+}
